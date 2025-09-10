@@ -1,0 +1,186 @@
+@font-face {
+  font-family: 'TT Lakes';
+  src: url('./assets/fonts/TTLakes-Regular.woff') format('woff');
+  font-weight: 400; /* Regular */
+  font-style: normal;
+}
+
+:root {
+  --main-text-color: #1B1C21;
+  --secondary-text-color: #1d1d1e;
+  --link-color: #45474D;
+  --accent-color: #FF3E79;
+  --light-blue-color: #55ffcf;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: var(--main-text-color);
+  background-color: #F8F8F8;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Стили для фиксированного header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 60px;
+  background: #fff;
+  z-index: 10;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+.buttons ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.menu {
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 320px;
+  height: calc(100vh - 60px);
+  background-color: #fff;
+  z-index: 5;
+  box-shadow: 16px 0 52px rgba(14, 24, 80, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+/* Стили для основного контента меню (navi) */
+.navi {
+  flex-grow: 1;
+  padding-right: 10px;
+}
+
+.navi ul {
+  list-style: none;
+}
+
+.navi ul li {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--secondary-text-color);
+  padding: 15px 0;
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease;
+}
+
+.navi ul li:hover {
+  opacity: 0.7;
+  transform: translateX(20px);
+  position: relative;
+  color: var(--main-text-color);
+}
+
+.navi ul li:hover::before {
+  content: '';
+  position: absolute;
+  left: -24px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 32px;
+  background-color: var(--light-blue-color);
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+/* Стили для активного элемента (Услуги и сервисы) */
+.navi ul .active {
+  color: var(--main-text-color);
+  position: relative;
+}
+
+.navi ul .active::before {
+  content: '';
+  position: absolute;
+  left: -24px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 32px;
+  background-color: var(--light-blue-color);
+  border-top-right-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+/* Стили для нижней части меню (info) */
+.info {
+  margin-top: auto;
+  padding-right: 24px;
+}
+
+.icons-info nav ul {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.icons-info nav ul li a img {
+  transition: opacity 0.3s ease-in-out;
+}
+
+.icons-info nav ul li a:hover img {
+  opacity: 0.7;
+}
+
+.info p {
+  font-size: 14px;
+  line-height: 18px;
+  color: var(--link-color);
+  margin-bottom: 4px;
+}
+
+.info strong {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  color: var(--main-text-color);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.lang {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--secondary-text-color);
+  display: flex;
+  gap: 7px;
+}
+
+.lang span {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.lang span:hover {
+  color: var(--main-text-color);
+}
