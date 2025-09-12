@@ -1,3 +1,4 @@
+https://muhammad-introvert.github.io/my-project-web-core-7.8/
 # CPS Sidebar Menu
 
 Это адаптивное боковое меню для веб-сайта с фиксированным **header** и интерактивной навигацией.  
